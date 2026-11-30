@@ -1,7 +1,7 @@
 {
-  "version": "0.21.0-beta.32",
-  "asset": "MatterDesk-0.21.0-beta.32-win-x64.zip",
-  "url": "https://github.com/ThFoolL/matterdesk-releases/releases/download/v0.21.0-beta.32/MatterDesk-0.21.0-beta.32-win-x64.zip",
-  "checksumsUrl": "https://github.com/ThFoolL/matterdesk-releases/releases/download/v0.21.0-beta.32/SHA256SUMS.txt",
-  "sha256": "9e47e27a746103400444198739a1b540b9d1da8be33d0e16d4e491f21816b882"
+  "version": "0.21.0-beta.33",
+  "asset": "MatterDesk-0.21.0-beta.33-win-x64.zip",
+  "url": "https://github.com/ThFoolL/matterdesk-releases/releases/download/v0.21.0-beta.33/MatterDesk-0.21.0-beta.33-win-x64.zip",
+  "checksumsUrl": "https://github.com/ThFoolL/matterdesk-releases/releases/download/v0.21.0-beta.33/SHA256SUMS.txt",
+  "sha256": "d56c976accb7d027411f8ef09c2c90baab55dc9207102a4f49f746e3ec56fa76"
 }
